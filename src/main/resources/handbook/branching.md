@@ -1,0 +1,1 @@
+Use short-lived feature branches created from main. Branch names start with feature/, fix/ or chore/. Rebase onto main before opening a pull request. Direct pushes to main are blocked by the repository settings.

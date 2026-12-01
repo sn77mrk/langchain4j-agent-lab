@@ -1,0 +1,1 @@
+AI coding assistants may be used for drafts. The author stays responsible for every line. Do not paste customer data or secrets into prompts. AI generated code goes through the normal review and quality gate.

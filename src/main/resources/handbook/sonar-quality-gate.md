@@ -1,0 +1,1 @@
+The SonarQube quality gate requires at least 80 percent coverage on new code, zero new blocker issues and duplication below 3 percent on new code. Code smells of severity major must be fixed or justified in the pull request.

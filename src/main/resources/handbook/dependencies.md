@@ -1,0 +1,1 @@
+Dependencies are pinned to exact versions. Security updates for critical vulnerabilities are applied within seven days. New libraries need approval from the architecture chapter before they are added.

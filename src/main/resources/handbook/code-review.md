@@ -1,0 +1,1 @@
+Every change needs one approving review before merge. Reviewers check correctness, tests, naming and security. Pull requests above 400 changed lines should be split into smaller ones. Authors answer all review comments before merging.
