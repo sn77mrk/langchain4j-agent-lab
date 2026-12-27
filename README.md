@@ -1,5 +1,7 @@
 # langchain4j-agent-lab
 
+[![ci](https://github.com/sn77mrk/langchain4j-agent-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/sn77mrk/langchain4j-agent-lab/actions/workflows/ci.yml)
+
 A small **Java 17 + LangChain4j 1.24** agent: it answers engineering-handbook questions with RAG, calls tools (handbook search, diff review, ticket proposal),
 is traced in the Langfuse ingestion format, guarded against prompt injection, and covered by 41 JUnit 5 / Mockito tests and an evaluation gate in CI (Java 17 and 21).
 
